@@ -1,4 +1,4 @@
-# Travelling Salesman Problem Solver using Ant Colony Optimization (ACO)
+# Travel Salesman Problem Solver using Ant Colony Optimization (ACO)
 
 A full-stack web application that solves the Travelling Salesman Problem (TSP) using the Ant Colony Optimization (ACO) algorithm and visualizes the optimized route on Google Maps using real-world road distances.
 
